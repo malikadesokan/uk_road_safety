@@ -24,4 +24,5 @@ python_scripts/collision_to_bq.py
 avoid-manual-tasks
 logs/
 note.md
+/dataset-exploration/*.sql
 
