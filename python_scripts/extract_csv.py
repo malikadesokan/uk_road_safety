@@ -3,6 +3,7 @@ import config
 
 # Extract Collisions Data and Save as CSV File
 def extract_collision_data():
+        """Extract collision data and save it as a CSV file."""
         print("Extracting collision data")
         df = pd.read_csv(config.COLLISION, dtype={
                 "collision_index" : "string",
